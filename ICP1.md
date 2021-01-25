@@ -14,4 +14,4 @@ The biggest challenges I've faced was using Python again since it has been a few
 
 Oh, and adding pictures to the Wiki is a pain in the butt. 
 
-Link to Youtube:
+Link to Youtube: https://youtu.be/AJaaBMz-Q9o
