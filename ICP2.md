@@ -12,4 +12,16 @@ After that is the Coreference Resolution, which is tying together pronouns and t
 
 The next task is Lemmatization, which is used to remove S endings in order to get to the 'base' word. This was done simply with nltk. 
 
-The last task is parsing, which 
+The last task is parsing, which is analyzing the sentence and separating each word into a parse tree. With nltk you're able to create a basic regex parser. To start, you have to indicate the grammar, or the rules you're using in order to group the words together. The output would be a tree, however due to using Google Colab it would not make it. 
+
+This was more difficult than the last project, mainly because it required going all in with NLP tasks and being unable to work with CoreNLP. In my opinion, the Coreference Resolution and the Parsing are the hardest to get, but that's mainly because I was unable to get both of them to work completely using Colab, and I am pretty sure I am missing important things in Grammar to classify all the words. 
+
+Images:
+![1](https://user-images.githubusercontent.com/54755613/106546483-eef5e680-64d0-11eb-9dea-91c946e5af1a.png)
+![2](https://user-images.githubusercontent.com/54755613/106546485-ef8e7d00-64d0-11eb-9c8e-add7f983f84b.png)
+![3](https://user-images.githubusercontent.com/54755613/106546477-ee5d5000-64d0-11eb-91e6-65019fe14fea.png)
+![4](https://user-images.githubusercontent.com/54755613/106546479-eef5e680-64d0-11eb-903f-93fd8786eeaa.png)
+![5](https://user-images.githubusercontent.com/54755613/106546481-eef5e680-64d0-11eb-9a5d-61287a2fd43d.png)
+
+
+Link to Youtube:
