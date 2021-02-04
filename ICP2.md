@@ -14,15 +14,15 @@ The next task is Lemmatization, which is used to remove S endings in order to ge
 
 The last task is parsing, which is analyzing the sentence and separating each word into a parse tree. With nltk you're able to create a basic regex parser. To start, you have to indicate the grammar, or the rules you're using in order to group the words together. Once you declare the grammar, you insert the grammar into nltk.RegresParser and are then able to parse through the POS. The output would be a tree, however due to using Google Colab I was unable to make a visual tree.
 
-This was more difficult than the last project, mainly because it required going all in with NLP tasks and being unable to work with CoreNLP. In my opinion, the Coreference Resolution and the Parsing are the hardest to get, but that's mainly because I was unable to get both of them to work completely using Colab, and I am pretty sure I am missing important things in Grammar to classify all the words.
+This was more difficult than the last project, mainly because it required going all in with NLP tasks and being unable to work with CoreNLP. In my opinion, the Coreference Resolution is the hardest to program, however I do not know if it is just because of Colab not being able to work with neuralcoref or if it was programmed incorrectly.
 
 Images:
-![1](https://user-images.githubusercontent.com/54755613/106546483-eef5e680-64d0-11eb-9dea-91c946e5af1a.png)
-![2](https://user-images.githubusercontent.com/54755613/106546485-ef8e7d00-64d0-11eb-9c8e-add7f983f84b.png)
-![3](https://user-images.githubusercontent.com/54755613/106546477-ee5d5000-64d0-11eb-91e6-65019fe14fea.png)
-![4](https://user-images.githubusercontent.com/54755613/106546479-eef5e680-64d0-11eb-903f-93fd8786eeaa.png)
-![5](https://user-images.githubusercontent.com/54755613/106546481-eef5e680-64d0-11eb-9a5d-61287a2fd43d.png)
-![6](https://user-images.githubusercontent.com/54755613/106546482-eef5e680-64d0-11eb-88bd-ec2c79dcd536.png)
-![7](https://user-images.githubusercontent.com/54755613/106546588-2c5a7400-64d1-11eb-8276-f9134a9f29aa.png)
+![1](https://user-images.githubusercontent.com/54755613/106843532-d79f3080-666b-11eb-8349-bd4c6464876f.png)
+![2](https://user-images.githubusercontent.com/54755613/106843533-d79f3080-666b-11eb-9a14-e456d01b3229.png)
+![3](https://user-images.githubusercontent.com/54755613/106843534-d837c700-666b-11eb-8cbf-3ebb676619cd.png)
+![4](https://user-images.githubusercontent.com/54755613/106843535-d837c700-666b-11eb-98e8-7ebd766f6ca1.png)
+![5](https://user-images.githubusercontent.com/54755613/106843536-d837c700-666b-11eb-9f21-ddabdf75e012.png)
+![6](https://user-images.githubusercontent.com/54755613/106843538-d837c700-666b-11eb-85fe-7e6fe6bf6b3d.png)
+![7](https://user-images.githubusercontent.com/54755613/106843539-d8d05d80-666b-11eb-9335-3e7de7451572.png)
 
 Link to Youtube: https://www.youtube.com/watch?v=XDCc6uxLy9Y
