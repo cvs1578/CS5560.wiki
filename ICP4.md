@@ -27,7 +27,22 @@ Next I used the groupBy function in order to group together the dataset by a spe
 
 ![](https://github.com/cvs1578/CS5560/blob/main/ICP4/Screenshots/5.png?raw=true)
 
-The last transformation I did was 
+The last transformation I did was dropDuplicates, which removes any duplicates in the dataset. This is very useful in computer analysis as it makes sure the data does not accidentally have any duplicates. In retrospect, I should've used a different group in order to show how dropDuplicates, however in a more practical sense dropDuplicate would be used with customerIDs in order to make sure the customer isn't analyzed twice.
+
+![](https://github.com/cvs1578/CS5560/blob/main/ICP4/Screenshots/6.png?raw=true)
+
+The first action I did on the datafile was count, which returns the amount of elements (rows) inside the dataset. To show how it worked, I did it on the entire dataset and also on the filtered dataset. 
+
+![](https://github.com/cvs1578/CS5560/blob/main/ICP4/Screenshots/7.png?raw=true)
+
+Next, I used the take(k) function. This function returns the first k elements in the dataset so it can be used without messing with the entire data file. It is also important to note that this function with this data returned a list of rows.
+
+![](https://github.com/cvs1578/CS5560/blob/main/ICP4/Screenshots/8.png?raw=true)
+
+The last function I used was collect(), which is effectively take(all). It returns the entire dataset as a list of rows so the data can be stored inside the program's memory.
+![](https://github.com/cvs1578/CS5560/blob/main/ICP4/Screenshots/9.png?raw=true)
+
+
 
 
 Youtube Link: https://youtu.be/vGoU5iLX8jk
