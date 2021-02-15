@@ -35,7 +35,7 @@ The first action I did on the datafile was count, which returns the amount of el
 
 ![](https://github.com/cvs1578/CS5560/blob/main/ICP4/Screenshots/7.png?raw=true)
 
-Next, I used the take(k) function. This function returns the first k elements in the dataset so it can be used without messing with the entire data file. It is also important to note that this function with this data returned a list of rows.
+Next, I used the take(k) function. This function returns the first k elements in the dataset so it can be used without messing with the entire data file. It is also important to note that this function with this data returned a list of rows, so after it's saved in order to show the output I used a for loop.
 
 ![](https://github.com/cvs1578/CS5560/blob/main/ICP4/Screenshots/8.png?raw=true)
 
@@ -45,5 +45,8 @@ The last function I used was collect(), which is effectively take(all). It retur
 
 
 
-Youtube Link: https://youtu.be/vGoU5iLX8jk
+**Youtube Link**: https://youtu.be/vGoU5iLX8jk
 
+**Conclusion**:
+
+From this ICP I learned the basics of Spark programming and how it is used in a dataset. For this project, I didn't really have much difficulties besides my experience with the groupBy function and trying to map the entire dataset.
