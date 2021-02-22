@@ -38,3 +38,12 @@ Next is ngrams, and for this project I decided to only do a 2-gram. Since the ma
 Next, let's make the function that will do all the tasks. You'll pass through a dataset that contains a column that is named "words", and it will automatically do tf-idf onto the dataset. The biggest thing to note here in this section of code is the number of features set to 229. I set it there precisely in order to get as accurate data as possible with these text files.
 
 ![](https://github.com/cvs1578/CS5560/blob/main/ICP5/Screenshots/6.png?raw=true)
+
+With the way this code is handled, there is no easy way to get the IDF numbers since it is in a special vector, so in order to get information I decided to save all the data and also all the tokenized words onto the disk.
+
+![](https://github.com/cvs1578/CS5560/blob/main/ICP5/Screenshots/7.png?raw=true)
+
+The data gets saved as a vector that is as big as the number of features times the amount of input data (so the text file words). The reason why the features above is set to 229 is to avoid long strings of blank data which prevents this code from accurately linking together the idf values and the tokenized words. If all text files were the same size, this data would be a lot more accurate. First, we have to store the data into a list with multiple for loops. Once you get to the third loop, the data is a double matrix with the hash side increasing by 1 and the idf side showing the idf values. For this lab, we only care about the IDF values because as long as it is inserted incermently then the data will correspond with the correct word. We do the same for the tokenized words.
+
+![](https://github.com/cvs1578/CS5560/blob/main/ICP5/Screenshots/8.png?raw=true)
+
