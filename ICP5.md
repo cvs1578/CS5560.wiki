@@ -43,7 +43,26 @@ With the way this code is handled, there is no easy way to get the IDF numbers s
 
 ![](https://github.com/cvs1578/CS5560/blob/main/ICP5/Screenshots/7.png?raw=true)
 
-The data gets saved as a vector that is as big as the number of features times the amount of input data (so the text file words). The reason why the features above is set to 229 is to avoid long strings of blank data which prevents this code from accurately linking together the idf values and the tokenized words. If all text files were the same size, this data would be a lot more accurate. First, we have to store the data into a list with multiple for loops. Once you get to the third loop, the data is a double matrix with the hash side increasing by 1 and the idf side showing the idf values. For this lab, we only care about the IDF values because as long as it is inserted incermently then the data will correspond with the correct word. We do the same for the tokenized words.
+The data gets saved as a vector that is as big as the number of features times the amount of input data (so the text file words). The reason why the features above is set to 229 is to avoid long strings of blank data which prevents this code from accurately linking together the idf values and the tokenized words. If all text files were the same size, this data would be a lot more accurate. First, we have to store the data into a list with multiple for loops. Once you get to the third loop, the data is a double matrix with the hash side increasing by 1 and the idf side showing the idf values. For this lab, we only care about the IDF values because as long as it is inserted incrementally then the data will correspond with the correct word. We do the same for the tokenized words.
 
 ![](https://github.com/cvs1578/CS5560/blob/main/ICP5/Screenshots/8.png?raw=true)
 
+Next, since both the word list and the idf list are roughly the same size we merge both lists together and sort it in order to find the top 10 words and values. Then we just make another list in order to store the words. It is very important to note that this data might not be accurate due to each text file not being the same size, causing some overlap between data. This solves all of the first objective.
+
+![](https://github.com/cvs1578/CS5560/blob/main/ICP5/Screenshots/9.png?raw=true)
+
+Next, we start the word2vec in order to find the vector representation of the words and similar words based on the data. We are still using the same dataset we passed into this function, and we just make a model by passing in the words column. With that, we can easily find the synonyms and cosine similarity of each of the top 10 words by using a simple for loop. It is important to note that in the code I did show(10), however it will only show 5 because I did findSynonyms(top[i],5) and it will only find the top 5 synonyms. Just a little error but it doesn't harm anything. This is the end of the main function and solves the second objective.
+
+![](https://github.com/cvs1578/CS5560/blob/main/ICP5/Screenshots/10.png?raw=true)
+
+Now that we have the function, all we have to do is call it and insert a dataset. First, we inserted the dataset without NLP (the first dataset we made). As you can see, it outputs the top 10 TF-IDF words and also finds all of their W2V. 
+
+![](https://github.com/cvs1578/CS5560/blob/main/ICP5/Screenshots/11.png?raw=true)
+
+Next we insert the lemmatization dataset. Compared to the other one, it does not have 'bona', instead it has on, and also it has different values for the W2V.
+
+![](https://github.com/cvs1578/CS5560/blob/main/ICP5/Screenshots/12.png?raw=true)
+
+Finally we pass in the ngram Dataset. As you can see, the words are not fully the same and the W2V also follows ngram rules. 
+
+![](https://github.com/cvs1578/CS5560/blob/main/ICP5/Screenshots/13.png?raw=true)
