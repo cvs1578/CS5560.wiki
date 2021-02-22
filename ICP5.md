@@ -67,7 +67,7 @@ Finally we pass in the ngram Dataset. As you can see, the words are not fully th
 
 ![](https://github.com/cvs1578/CS5560/blob/main/ICP5/Screenshots/13.png?raw=true)
 
-**Youtube Link**:
+**Youtube Link**: https://youtu.be/Ieft53Z0pjU 
 
 **Conclusion**:
 
