@@ -15,4 +15,23 @@ This ICP introduces us to tf-idf weighting on various .txt documents and w2v wor
 * Try with NGrams
 
 **Design and Implementation**:
-The first thing we have to do is install all appropriate files. Since we are doing TF_IDF on the dataset, and because we used it in the example, We are going to install and import pyspark. Since pyspark does not have lemmatization, 
+The first thing we have to do is install all appropriate files. Since we are doing TF_IDF on the dataset, and because we used it in the example, We are going to install and import pyspark. Since pyspark does not have lemmatization, we also have to download nltk.
+
+![](https://github.com/cvs1578/CS5560/blob/main/ICP5/Screenshots/1.png?raw=true)
+
+Next we need to start our spark session and declare our dataframe. Since I am importing multiple text files, I thought the best way to make the dataset would be to use union on all of them, however this way I was unable to make an id for them.
+
+![](https://github.com/cvs1578/CS5560/blob/main/ICP5/Screenshots/2.png?raw=true)
+
+Now that we have the dataset, we have to tokenize the data so we can do analysis on it. This is done with a simple Tokenizer transformation.
+
+![](https://github.com/cvs1578/CS5560/blob/main/ICP5/Screenshots/3.png?raw=true)
+
+I figured the easiest way to do this ICP would be to make the three different inputs(without NLP, lemmatize, and n-gram) before a main function which would do all the tasks. In order for all of the datasets to be used, they have to have the same column name for their main data. So I started with lemmatizing. Since Spark doesn't have lemmatizer, I had to collect the tokenwords into memory. After that, I iterated 3 for loops in order to access each individual word, and then I saved the lemmatization of that word back into the memory. After that I created a dataframe by just passing it in.
+
+![](https://github.com/cvs1578/CS5560/blob/main/ICP5/Screenshots/4.png?raw=true)
+
+Next is ngrams, and for this project I decided to only do a 2-gram. Since the main function that will do all the calculations uses the column "words", I was unable to just pass on the tokenized dataset. To get around it, I tokenized the dataset again, only this time setting the output column to "ngram". Then I was able to implement the ngram dataset by setting the input column to ngram and the output column to words.
+
+![](https://github.com/cvs1578/CS5560/blob/main/ICP5/Screenshots/5.png?raw=true)
+
