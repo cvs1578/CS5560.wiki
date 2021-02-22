@@ -66,3 +66,9 @@ Next we insert the lemmatization dataset. Compared to the other one, it does not
 Finally we pass in the ngram Dataset. As you can see, the words are not fully the same and the W2V also follows ngram rules. 
 
 ![](https://github.com/cvs1578/CS5560/blob/main/ICP5/Screenshots/13.png?raw=true)
+
+**Youtube Link**:
+
+**Conclusion**:
+
+From this ICP I learned a bit more about Spark programming and TF-IDF and W2V. I also learned that it is easy to make a function in order to obtain data from multiple types of datasets as long as they have a common theme/column. This ICP was really challenging for me due to my limited experience with Spark, and also because I was unable to find a clear way in order to output the 10 TF-IDF since the code that was given as an example did not have a clear way to read the data besides the weird vector. With that, I had to find a way to make the vector readable and also be able to get accurate enough data. 
