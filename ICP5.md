@@ -35,3 +35,6 @@ Next is ngrams, and for this project I decided to only do a 2-gram. Since the ma
 
 ![](https://github.com/cvs1578/CS5560/blob/main/ICP5/Screenshots/5.png?raw=true)
 
+Next, let's make the function that will do all the tasks. You'll pass through a dataset that contains a column that is named "words", and it will automatically do tf-idf onto the dataset. The biggest thing to note here in this section of code is the number of features set to 229. I set it there precisely in order to get as accurate data as possible with these text files.
+
+![](https://github.com/cvs1578/CS5560/blob/main/ICP5/Screenshots/6.png?raw=true)
