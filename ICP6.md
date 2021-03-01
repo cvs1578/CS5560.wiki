@@ -74,6 +74,6 @@ For this data, it seems like the best values for my chosen hyperparameters are: 
 
 
 
-**Youtube Link**:
+**Youtube Link**: https://youtu.be/fn8ABlWrWa4
 
 **Conclusion**:
