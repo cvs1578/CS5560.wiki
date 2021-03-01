@@ -76,4 +76,5 @@ For this data, it seems like the best values for my chosen hyperparameters are: 
 
 **Youtube Link**: https://youtu.be/fn8ABlWrWa4
 
-**Conclusion**:
+**Conclusion**: 
+For this ICP I learned about LDA and how its hyperparameters worked. The reason why I chose the three hyperparameters was due to me thinking those would generate the biggest difference in coherence score. The biggest challenge for me for this ICP was really learning about ldamodel. 
