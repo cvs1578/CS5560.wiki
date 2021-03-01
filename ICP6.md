@@ -11,7 +11,9 @@ The code that we used was given to us in class, and the only thing that was chan
 * decay: A number between (0.5, 1] to weight what percentage of the previous lambda value is forgotten when each new document is examined.
 
 For each run, I changed one value in order to compare the coherence score and the pyLDAvis image in order to choose the next values. I kept track of all the runs, hyperparameter values, and coherence score in the image below:
-![](
+![](https://github.com/cvs1578/CS5560/blob/main/ICP6/Screenshots/Data.png?raw=true)
+
+
 **Youtube Link**:
 
 **Conclusion**:
