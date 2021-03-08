@@ -55,4 +55,4 @@ Now that we are introduced to the query, it's time to make use of it by adding a
 
 **Youtube Link**: 
 
-**Conclusion**: 
+**Conclusion**: With this ICP I learned about the basics of the Protege tool and how 'simple' it is to create and show an ontology. I personally think that the interface of protege is very user friendly with creating an ontology, and the only difficulty I had was relating to SPARQL query, however that was only due to me forgetting to add a # at the end of the end of the onturi link. 
