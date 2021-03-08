@@ -28,12 +28,30 @@ Now that we are introduced to the query, it's time to make use of it by adding a
 
 ![](https://github.com/cvs1578/CS5560/blob/main/ICP7/Images/6.png?raw=true)
 
-The final visualization is so, with the only individual in the Persons class being Mary:
+
+
+**a.** The entities in this ontology are the classes (Ethnicity, Gender, Person, Daughter, Father, Mother, Offspring, Parent, Son) and the Individuals (Male, Female, Mary). 
+
+![](https://github.com/cvs1578/CS5560/blob/main/ICP7/Images/7.png?raw=true)
+
+![](https://github.com/cvs1578/CS5560/blob/main/ICP7/Images/10.png?raw=true)
+
+**b.** The Predicates are the object properties and the data properties (hasChild, hasGender, hasParent, hasSibling, fullName)
+
+![](https://github.com/cvs1578/CS5560/blob/main/ICP7/Images/8.png?raw=true)
+
+![](https://github.com/cvs1578/CS5560/blob/main/ICP7/Images/9.png?raw=true)
+
+**c.** We have two different type of triplets made in this oncology: One where the values are not yet defined with individuals and the other that is defined with individuals. In the Daughter subclass we have Daughter -> hasParent -> some Person, Daughter -> hasGender -> value Female. In the Mary we have Mary -> hasGender -> Female, Mary -> fullName -> "Mary Jost". The other predicates are not used in the current oncology.
+
+![](https://github.com/cvs1578/CS5560/blob/main/ICP7/Images/12.png?raw=true)
+
+![](https://github.com/cvs1578/CS5560/blob/main/ICP7/Images/11.png?raw=true)
+
+
+**2.** The final visualization is so, with the only individual in the Persons class being Mary:
 
 ![](https://github.com/cvs1578/CS5560/blob/main/ICP7/Images/5.png?raw=true)
-
-**a.** 
-
 
 **Youtube Link**: 
 
