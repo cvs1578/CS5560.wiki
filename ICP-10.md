@@ -65,8 +65,14 @@ Next we shall experiment with reducing the amount of samples of negative and neu
 ![](https://github.com/cvs1578/CS5560/blob/main/ICP10/Images/24.png?raw=true)
 ![](https://github.com/cvs1578/CS5560/blob/main/ICP10/Images/D-4.png?raw=true)
 
-Finally we will change the batch size. The batch size size is the number of samples that is put into the network to train at a single epoch/iteration. In general, and as seen in the data below, the smaller the batch size the more accurate the data since it samples more epochs. It does, however, increase the training time. 
+Finally we will change the batch size. The batch size size is the number of samples that is put into the network to train at a single epoch/iteration. In general, and as seen in the data below, the smaller the batch size the more accurate the data since it samples more epochs. It does, however, increase the training time, however that was not an issue with this current network and with using a computer stronger than my old laptop.
 
 ![](https://github.com/cvs1578/CS5560/blob/main/ICP10/Images/25.png?raw=true)
 ![](https://github.com/cvs1578/CS5560/blob/main/ICP10/Images/26.png?raw=true)
 ![](https://github.com/cvs1578/CS5560/blob/main/ICP10/Images/D-5.png?raw=true)
+
+**Youtube Link**: https://youtu.be/g9WZF-GEWoI
+
+**Conclusion**:
+
+This ICP was very straight forward and was a good way of showing us how the hyperparameters work with efficiency. The biggest issue I had was the time for the code to fully operate due to my laptop, however working on this with a stronger PC greatly reduced the time (you can literally see the moment where I switched computers in the fitting models since each epoch shows how long it took). 
