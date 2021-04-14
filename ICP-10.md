@@ -24,3 +24,13 @@ The first objective is to runt the code and get it to run. It's important to not
 ![](https://github.com/cvs1578/CS5560/blob/main/ICP10/Images/8.png?raw=true)
 ![](https://github.com/cvs1578/CS5560/blob/main/ICP10/Images/9.png?raw=true)
 ![](https://github.com/cvs1578/CS5560/blob/main/ICP10/Images/10.png?raw=true)
+
+
+
+First, we'll be changing the train/test ratio. With this code, all that is needed is to change the test_size. In neural networks, it is best practice to keep your training size as high as possible because the more a network trains the more 'experience' it gets and the more accurate it is. This is easy seen with the data, obtaining 0.933 accuracy with a train/test ratio of 80/20. 
+
+![](https://github.com/cvs1578/CS5560/blob/main/ICP10/Images/11.png?raw=true)
+![](https://github.com/cvs1578/CS5560/blob/main/ICP10/Images/12.png?raw=true)
+![](https://github.com/cvs1578/CS5560/blob/main/ICP10/Images/13.png?raw=true)
+![](https://github.com/cvs1578/CS5560/blob/main/ICP10/Images/14.png?raw=true)
+![](https://github.com/cvs1578/CS5560/blob/main/ICP10/Images/D-1.png?raw=true)
