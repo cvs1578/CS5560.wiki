@@ -71,7 +71,7 @@ Finally we will change the batch size. The batch size size is the number of samp
 ![](https://github.com/cvs1578/CS5560/blob/main/ICP10/Images/26.png?raw=true)
 ![](https://github.com/cvs1578/CS5560/blob/main/ICP10/Images/D-5.png?raw=true)
 
-**Youtube Link**: https://youtu.be/g9WZF-GEWoI
+**Youtube Link**: https://youtu.be/kEyczZEQQq4
 
 **Conclusion**:
 
