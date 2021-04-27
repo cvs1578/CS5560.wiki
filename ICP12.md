@@ -31,7 +31,7 @@ The final epoch gave us a loss of 0.0452, which is pretty low so good. Now it's 
 
 The results are close shape wise, however there is a big difference in the actual values as the closing price went up. It was, however, still able to predict the general shape of the data, so even though it was not as accurate, it was pretty precise with the shape.
 
-**Youtube Link**:
+**Youtube Link**: https://youtu.be/rx9t_B_Rhs8
 
 **Conclusion**:
 In my opinion, this was the hardest ICP due to the amount of steps needed to get it working. It took days just trying to get it working, with countless google searches. At one point, my graph looked like this:
